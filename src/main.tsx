@@ -8,7 +8,7 @@ import "instantsearch.css/components/chat.css";
 import "./styles.css";
 import { coverage } from "./data";
 import { WeatherResultsLayout } from "./weather-results";
-import { signalDock } from "./signaldock.client";
+import { conduit } from "./conduit.client";
 
 const appId = import.meta.env.VITE_ALGOLIA_APP_ID;
 const searchKey = import.meta.env.VITE_ALGOLIA_SEARCH_API_KEY;
@@ -23,9 +23,9 @@ const questions = [
   { label: "Freezing days", text: "Which city had the most freezing days in 2024?" },
 ];
 
-function SignalDockPageView() {
+function ConduitPageView() {
   React.useEffect(() => {
-    if (!signalDock) return;
+    if (!conduit) return;
 
     void signalDock
       .pageView({ path: window.location.pathname, utm: { campaign: "algolia-noaa" } })
@@ -130,7 +130,7 @@ function ExampleQueryBridge({ chatRef }: { chatRef: React.RefObject<ChatHandle |
 function App() {
   return (
     <>
-      <SignalDockPageView />
+      <ConduitPageView />
       <main className="page-shell">
       <div className="demo-layout">
         <section className="explanation" aria-labelledby="page-heading">

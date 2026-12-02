@@ -14,7 +14,7 @@ cp .env.example .env.local
 Browser variables in `.env.local`:
 
 ```bash
-VITE_ALGOLIA_APP_ID=<the existing noaa application id>
+VITE_ALGOLIA_APP_ID=<the existing noaa application id>\nVITE_CONDUIT_APP_KEY=<the Conduit app key registered for this site's origin>
 VITE_ALGOLIA_SEARCH_API_KEY=<search-only key>
 VITE_ALGOLIA_INDEX_NAME=noaa_weather_demo
 VITE_ALGOLIA_AGENT_ID=<published Agent Studio agent UUID>
@@ -78,4 +78,4 @@ The UI has coverage, source, loading/error/no-configuration messaging, responsiv
 
 ## Deployment
 
-Create a Vercel project named `algolia-noaa`, set the four `VITE_*` variables in the project environment, and deploy with `npm run build` and `dist`. Do not add admin, NOAA, Vercel, or provider secrets to the public project.
+Use the existing Vercel project and keep its current production domain. Set the four existing Algolia `VITE_*` values and `VITE_CONDUIT_APP_KEY` in the project environment. The Conduit key must belong to the Algolia Demos app and its registered allowed origin must include the exact production hostname. Deploy with `npm run build` and `dist`. Do not add admin, NOAA, Vercel, or provider secrets to public variables.

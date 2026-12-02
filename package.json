@@ -17,11 +17,11 @@
   },
   "dependencies": {
     "@algolia/client-search": "latest",
-    "@fielddaylabs/signaldock-sdk": "1.0.2",
     "algoliasearch": "latest",
     "react": "latest",
     "react-dom": "latest",
-    "react-instantsearch": "latest"
+    "react-instantsearch": "latest",
+    "@fielddaylabs/conduit-sdk": "file:vendor/conduit/fielddaylabs-conduit-sdk-0.1.1.tgz"
   },
   "devDependencies": {
     "@types/node": "^22.10.0",
