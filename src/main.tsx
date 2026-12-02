@@ -27,7 +27,7 @@ function ConduitPageView() {
   React.useEffect(() => {
     if (!conduit) return;
 
-    void signalDock
+    void conduit
       .pageView({ path: window.location.pathname, utm: { campaign: "algolia-noaa" } })
       .catch(() => undefined);
   }, []);

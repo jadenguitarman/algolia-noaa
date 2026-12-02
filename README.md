@@ -14,7 +14,8 @@ cp .env.example .env.local
 Browser variables in `.env.local`:
 
 ```bash
-VITE_ALGOLIA_APP_ID=<the existing noaa application id>\nVITE_CONDUIT_APP_KEY=<the Conduit app key registered for this site's origin>
+VITE_ALGOLIA_APP_ID=<the existing noaa application id>
+VITE_CONDUIT_APP_KEY=<the Conduit app key registered for this site's origin>
 VITE_ALGOLIA_SEARCH_API_KEY=<search-only key>
 VITE_ALGOLIA_INDEX_NAME=noaa_weather_demo
 VITE_ALGOLIA_AGENT_ID=<published Agent Studio agent UUID>
