@@ -79,4 +79,4 @@ The UI has coverage, source, loading/error/no-configuration messaging, responsiv
 
 ## Deployment
 
-Use the existing Vercel project and keep its current production domain. Set the four existing Algolia `VITE_*` values and `VITE_CONDUIT_APP_KEY` in the project environment. The Conduit key must belong to the Algolia Demos app and its registered allowed origin must include the exact production hostname. Deploy with `npm run build` and `dist`. Do not add admin, NOAA, Vercel, or provider secrets to public variables.
+Use the existing Vercel project and keep its current production domain. Set the four existing Algolia `VITE_*` values and `VITE_CONDUIT_APP_KEY` in the project environment. The Conduit key must belong to the Algolia Demos app and its registered allowed origin must include the exact production hostname. Vite embeds `VITE_*` values in the client bundle at build time, so redeploy after changing them. Deploy with `npm run build` and `dist`. Do not add admin, NOAA, Vercel, or provider secrets to public variables.
